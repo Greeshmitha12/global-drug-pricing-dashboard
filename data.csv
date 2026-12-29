@@ -1,0 +1,37 @@
+drug_name,generic_name,therapeutic_area,country,hta_agency,approval_date,hta_decision_date,time_to_reimbursement_days,list_price_annual_usd,estimated_discount_pct,reimbursement_status,price_index_vs_us
+Keytruda,Pembrolizumab,Oncology,United States,ICER,2014-09-04,2015-03-10,187,188000,15,Recommended,1.00
+Keytruda,Pembrolizumab,Oncology,United Kingdom,NICE,2015-07-17,2016-05-12,300,104000,32,Restricted,0.55
+Keytruda,Pembrolizumab,Oncology,Germany,G-BA,2015-07-17,2016-01-21,188,118000,24,Recommended,0.63
+Keytruda,Pembrolizumab,Oncology,France,HAS,2015-07-17,2016-09-14,424,99000,28,Restricted,0.53
+Keytruda,Pembrolizumab,Oncology,Canada,CDA-AMC,2015-05-19,2016-06-30,408,108000,30,Restricted,0.57
+Keytruda,Pembrolizumab,Oncology,Japan,MHLW,2016-09-28,2017-02-15,140,89000,18,Recommended,0.47
+Ozempic,Semaglutide,Metabolic,United States,ICER,2017-12-05,2018-06-20,197,11200,35,Recommended,1.00
+Ozempic,Semaglutide,Metabolic,United Kingdom,NICE,2018-02-08,2019-01-16,342,1650,20,Restricted,0.15
+Ozempic,Semaglutide,Metabolic,Germany,G-BA,2018-02-08,2018-09-06,210,1950,15,Restricted,0.17
+Ozempic,Semaglutide,Metabolic,France,HAS,2018-02-08,2019-04-10,426,1580,22,Restricted,0.14
+Ozempic,Semaglutide,Metabolic,Canada,CDA-AMC,2018-01-04,2018-11-28,328,2400,25,Restricted,0.21
+Ozempic,Semaglutide,Metabolic,Japan,MHLW,2020-03-25,2020-06-29,96,1720,10,Recommended,0.15
+Dupixent,Dupilumab,Immunology,United States,ICER,2017-03-28,2017-10-12,198,46800,22,Recommended,1.00
+Dupixent,Dupilumab,Immunology,United Kingdom,NICE,2017-09-26,2018-08-01,309,18500,35,Restricted,0.40
+Dupixent,Dupilumab,Immunology,Germany,G-BA,2017-09-26,2018-03-15,170,22400,25,Recommended,0.48
+Dupixent,Dupilumab,Immunology,France,HAS,2017-09-26,2018-11-08,408,19200,28,Restricted,0.41
+Dupixent,Dupilumab,Immunology,Canada,CDA-AMC,2017-11-30,2018-09-20,294,21600,30,Restricted,0.46
+Dupixent,Dupilumab,Immunology,Japan,MHLW,2018-01-19,2018-04-18,89,16900,15,Recommended,0.36
+Enhertu,Trastuzumab deruxtecan,Oncology,United States,ICER,2019-12-20,2020-07-15,208,162000,18,Recommended,1.00
+Enhertu,Trastuzumab deruxtecan,Oncology,United Kingdom,NICE,2021-01-18,2021-10-20,275,92000,34,Restricted,0.57
+Enhertu,Trastuzumab deruxtecan,Oncology,Germany,G-BA,2021-01-18,2021-07-15,178,105000,22,Recommended,0.65
+Enhertu,Trastuzumab deruxtecan,Oncology,France,HAS,2021-01-18,2022-03-09,415,94000,26,Recommended,0.58
+Enhertu,Trastuzumab deruxtecan,Oncology,Canada,CDA-AMC,2021-04-15,2022-01-27,287,98000,28,Restricted,0.60
+Enhertu,Trastuzumab deruxtecan,Oncology,Japan,MHLW,2020-03-25,2020-05-25,61,76000,12,Recommended,0.47
+Entresto,Sacubitril/valsartan,Cardiology,United States,ICER,2015-07-07,2016-01-28,205,7800,30,Recommended,1.00
+Entresto,Sacubitril/valsartan,Cardiology,United Kingdom,NICE,2015-11-19,2016-04-27,160,1520,18,Recommended,0.19
+Entresto,Sacubitril/valsartan,Cardiology,Germany,G-BA,2015-11-19,2016-05-19,182,1980,20,Recommended,0.25
+Entresto,Sacubitril/valsartan,Cardiology,France,HAS,2015-11-19,2016-10-12,328,1640,22,Recommended,0.21
+Entresto,Sacubitril/valsartan,Cardiology,Canada,CDA-AMC,2015-10-02,2016-07-21,293,2100,25,Restricted,0.27
+Entresto,Sacubitril/valsartan,Cardiology,Japan,MHLW,2020-06-29,2020-08-26,58,1450,10,Recommended,0.19
+Skyrizi,Risankizumab,Immunology,United States,ICER,2019-04-23,2019-11-05,196,82500,28,Recommended,1.00
+Skyrizi,Risankizumab,Immunology,United Kingdom,NICE,2019-04-26,2019-08-21,117,22500,35,Recommended,0.27
+Skyrizi,Risankizumab,Immunology,Germany,G-BA,2019-04-26,2019-10-17,174,25800,22,Recommended,0.31
+Skyrizi,Risankizumab,Immunology,France,HAS,2019-04-26,2020-02-19,299,21400,27,Restricted,0.26
+Skyrizi,Risankizumab,Immunology,Canada,CDA-AMC,2019-04-17,2019-12-18,245,24200,30,Not Recommended,0.29
+Skyrizi,Risankizumab,Immunology,Japan,MHLW,2019-03-26,2019-05-22,57,19600,14,Recommended,0.24
